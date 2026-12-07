@@ -1,0 +1,11 @@
+transaction_id,order_date,customer_id,product,quantity,unit_price,status
+TXN001,2026-12-06,C001,Laptop,1,850.00,completed
+TXN002,2026-12-06,C002,Mouse,2,25.00,completed
+TXN003,2026-12-06,C003,Keyboard,1,75.00,completed
+TXN004,2026-12-06,C004,Monitor,2,220.00,completed
+TXN005,2026-12-06,C005,Headphones,1,120.00,cancelled
+TXN006,2026-12-06,C006,Laptop,1,850.00,completed
+TXN007,2026-12-06,C007,Mouse,3,25.00,refunded
+TXN008,2026-12-06,C008,Keyboard,2,75.00,completed
+TXN009,2026-12-06,C009,Monitor,1,220.00,completed
+TXN010,2026-12-06,C010,Headphones,2,120.00,completed
